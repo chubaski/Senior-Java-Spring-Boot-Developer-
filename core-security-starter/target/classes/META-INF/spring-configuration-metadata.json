@@ -1,0 +1,45 @@
+{
+  "groups": [
+    {
+      "name": "app.security",
+      "type": "com.example.securitystarter.config.SecurityProperties",
+      "sourceType": "com.example.securitystarter.config.SecurityProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "app.security.header",
+      "type": "java.lang.String",
+      "sourceType": "com.example.securitystarter.config.SecurityProperties"
+    },
+    {
+      "name": "app.security.issuer",
+      "type": "java.lang.String",
+      "sourceType": "com.example.securitystarter.config.SecurityProperties"
+    },
+    {
+      "name": "app.security.public-paths",
+      "type": "java.util.List<java.lang.String>",
+      "sourceType": "com.example.securitystarter.config.SecurityProperties"
+    },
+    {
+      "name": "app.security.secret",
+      "type": "java.lang.String",
+      "sourceType": "com.example.securitystarter.config.SecurityProperties"
+    },
+    {
+      "name": "app.security.token-expiry-minutes",
+      "type": "java.lang.Long",
+      "sourceType": "com.example.securitystarter.config.SecurityProperties"
+    },
+    {
+      "name": "app.security.token-prefix",
+      "type": "java.lang.String",
+      "sourceType": "com.example.securitystarter.config.SecurityProperties"
+    }
+  ],
+  "hints": [],
+  "ignored": {
+    "properties": []
+  }
+}

@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: sample-application
+  datasource:
+    url: jdbc:h2:mem:securitydb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    open-in-view: false
+  h2:
+    console:
+      enabled: true
+
+app:
+  security:
+    secret: my-super-secret-signing-key-for-jwt-demo-please-change-in-production-123456
+    token-expiry-minutes: 60
+    issuer: sample-application
+
+logging:
+  level:
+    com.example.securitystarter: INFO

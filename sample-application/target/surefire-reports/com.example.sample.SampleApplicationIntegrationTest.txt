@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.example.sample.SampleApplicationIntegrationTest
+-------------------------------------------------------------------------------
+Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 14.33 s -- in com.example.sample.SampleApplicationIntegrationTest

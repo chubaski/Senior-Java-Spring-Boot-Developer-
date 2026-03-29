@@ -1,0 +1,12 @@
+com\example\securitystarter\error\JsonAuthenticationEntryPoint.class
+com\example\securitystarter\jwt\JwtTokenService.class
+META-INF\spring-configuration-metadata.json
+com\example\securitystarter\filter\JwtAuthenticationFilter.class
+com\example\securitystarter\web\CurrentUserFacade.class
+com\example\securitystarter\error\JsonAccessDeniedHandler.class
+com\example\securitystarter\autoconfigure\SecurityAutoConfiguration.class
+com\example\securitystarter\error\ErrorResponseFactory.class
+com\example\securitystarter\principal\AuthenticatedUser.class
+com\example\securitystarter\error\ErrorResponse.class
+com\example\securitystarter\config\SecurityProperties.class
+com\example\securitystarter\logging\AuthenticatedUserLoggingFilter.class

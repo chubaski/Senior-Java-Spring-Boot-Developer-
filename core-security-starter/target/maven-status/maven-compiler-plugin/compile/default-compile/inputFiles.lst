@@ -1,0 +1,11 @@
+C:\Users\DELL\Downloads\Compressed\mnt\data\senior-security-assessment\core-security-starter\src\main\java\com\example\securitystarter\autoconfigure\SecurityAutoConfiguration.java
+C:\Users\DELL\Downloads\Compressed\mnt\data\senior-security-assessment\core-security-starter\src\main\java\com\example\securitystarter\config\SecurityProperties.java
+C:\Users\DELL\Downloads\Compressed\mnt\data\senior-security-assessment\core-security-starter\src\main\java\com\example\securitystarter\error\ErrorResponse.java
+C:\Users\DELL\Downloads\Compressed\mnt\data\senior-security-assessment\core-security-starter\src\main\java\com\example\securitystarter\error\ErrorResponseFactory.java
+C:\Users\DELL\Downloads\Compressed\mnt\data\senior-security-assessment\core-security-starter\src\main\java\com\example\securitystarter\error\JsonAccessDeniedHandler.java
+C:\Users\DELL\Downloads\Compressed\mnt\data\senior-security-assessment\core-security-starter\src\main\java\com\example\securitystarter\error\JsonAuthenticationEntryPoint.java
+C:\Users\DELL\Downloads\Compressed\mnt\data\senior-security-assessment\core-security-starter\src\main\java\com\example\securitystarter\filter\JwtAuthenticationFilter.java
+C:\Users\DELL\Downloads\Compressed\mnt\data\senior-security-assessment\core-security-starter\src\main\java\com\example\securitystarter\jwt\JwtTokenService.java
+C:\Users\DELL\Downloads\Compressed\mnt\data\senior-security-assessment\core-security-starter\src\main\java\com\example\securitystarter\logging\AuthenticatedUserLoggingFilter.java
+C:\Users\DELL\Downloads\Compressed\mnt\data\senior-security-assessment\core-security-starter\src\main\java\com\example\securitystarter\principal\AuthenticatedUser.java
+C:\Users\DELL\Downloads\Compressed\mnt\data\senior-security-assessment\core-security-starter\src\main\java\com\example\securitystarter\web\CurrentUserFacade.java
